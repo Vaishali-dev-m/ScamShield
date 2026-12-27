@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "Digital arrest scam prevention, encrypted family safety guard, real-time threat analysis, and instant emergency SOS dispatch.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

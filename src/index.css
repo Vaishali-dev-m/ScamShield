@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #081528;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+  --color-brand: #0B3D91;
+  --color-brand-hover: #082F70;
+  --color-brand-soft: #EBF1FA;
+  --color-danger: #B91C1C;
+  --color-danger-soft: #FEF2F2;
+  --color-warning: #B45309;
+  --color-warning-soft: #FFFBEB;
+  --color-safe: #047857;
+  --color-safe-soft: #ECFDF5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.scamshield-bg {
+  background-color: #081528;
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(29, 78, 216, 0.24), transparent 46%),
+    radial-gradient(circle at 85% 80%, rgba(15, 118, 110, 0.16), transparent 42%),
+    linear-gradient(180deg, #0b1b34 0%, #081528 55%, #06101f 100%);
+}
+
+/* Crisp institutional widget surface */
+.widget-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px -16px rgba(2, 6, 23, 0.35);
+}

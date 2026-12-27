@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "name": "vm",
+      "email": "you@email.com",
+      "role": "ADMIN",
+      "passwordHash": "scrypt$16384$8$1$tq8pxlbmCFTc1l6KLrDO2A==$natPDEvjLT8oJJC+oKsZB67gIhznv0v4XEQ4agh71w3F6efWuaxbNwqN49oY3xeyt7d7hsJLJYRRsmdKmnC2Eg==",
+      "phoneEnc": {
+        "v": 1,
+        "alg": "aes-256-gcm",
+        "iv": "dVYOABIm9re3Uzk0",
+        "tag": "SA12X8Kq1Xhmc5rvIwuM6Q==",
+        "ct": "FO3U2G4j9n4LMA=="
+      },
+      "localPoliceStationEnc": null,
+      "localPoliceNumberEnc": {
+        "v": 1,
+        "alg": "aes-256-gcm",
+        "iv": "7V5a0cgmprM9xMXp",
+        "tag": "93+2XDdT5vHP5RR9coHXbg==",
+        "ct": "c4V0"
+      },
+      "cyberCrimeNumberEnc": {
+        "v": 1,
+        "alg": "aes-256-gcm",
+        "iv": "NsMNRS4anZh/Ehre",
+        "tag": "xkmGpuWy7LNyS4AjbDPejw==",
+        "ct": "ccakvg=="
+      },
+      "notificationsEnabled": false,
+      "completedScenarios": [],
+      "createdAt": "2026-12-27T06:30:01.022Z",
+      "lastLoginAt": "2026-12-27T06:56:57.156Z"
+    }
+  ],
+  "familyContacts": [],
+  "scans": [],
+  "alerts": [
+    {
+      "id": "d61ff4a7-961c-4bb7-8c12-4ca9bc7de17a",
+      "userId": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "type": "SECURITY",
+      "title": "ScamShield Protection Active",
+      "messageEnc": {
+        "v": 1,
+        "alg": "aes-256-gcm",
+        "iv": "Lev6fItWNdSeHYF2",
+        "tag": "Wj2Cq8juKHYEJVC34UzXLw==",
+        "ct": "0kzIov8X3Aj+rERaHedVQz77oNPHJBWnysaOoxHoPfGoYQl5PFTNoZOX10UGqLg9XZCrKwmAwfq4ZIH8jdG3EbFcYalE6hzrOZcirygamRdmCbu3WPRcx/fzMiRj1BuRE9d6mkQdy3F+iBjL/yHk2qJvVikpOAbulUbWvf2LWA=="
+      },
+      "severity": "LOW",
+      "read": false,
+      "createdAt": "2026-12-27T06:30:01.022Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "0565582e-237f-4496-bbad-a1c680d632f7",
+      "userId": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "action": "Signed In",
+      "detail": "Authenticated successfully and issued a new HS256 JWT session.",
+      "createdAt": "2026-12-27T06:56:57.157Z"
+    },
+    {
+      "id": "82aec9cc-2dc1-4fd4-aa40-4adf80f416ed",
+      "userId": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "action": "Signed In",
+      "detail": "Authenticated successfully and issued a new HS256 JWT session.",
+      "createdAt": "2026-12-27T06:41:56.628Z"
+    },
+    {
+      "id": "b93e1ce3-bdb7-434d-8d09-489417f4a3f6",
+      "userId": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "action": "Signed In",
+      "detail": "Authenticated successfully and issued a new HS256 JWT session.",
+      "createdAt": "2026-12-27T06:30:39.188Z"
+    },
+    {
+      "id": "5c8aefcc-3618-4a70-8bc0-1f32929cc861",
+      "userId": "446959c4-ecff-4602-9798-4e9876b186c7",
+      "action": "Account Registered",
+      "detail": "Created first account with scrypt password hash and AES-256-GCM field encryption (Admin role).",
+      "createdAt": "2026-12-27T06:30:01.024Z"
+    }
+  ],
+  "revokedTokens": []
+}
